@@ -3,7 +3,7 @@ export default function Friend ({friend}){
     const {name} = friend;
     const {email}= friend;
     const {username}= friend;
-    const {phone}= friend;
+    const {phone}= friend
     return(
         <div className="card">
             <h1>Name: {name} </h1>

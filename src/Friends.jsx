@@ -8,7 +8,7 @@ export default function Friends ({friendsPromise}) {
         <div className="card">
             <h1>Friends: {friends.length} </h1>
             {
-                friends.map( friend => <Friend friend={friend} ></Friend>)
+                friends.map( friend => <Friend key={friend.id} friend={friend} ></Friend>)
             }
         </div>
     )
